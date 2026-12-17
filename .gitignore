@@ -1,0 +1,23 @@
+# Configuration locale (identifiants base de données) — ne jamais publier
+config.php
+.env
+*.env
+install/.lock
+
+# Fichiers envoyés depuis l'admin (photos produits/catégories)
+uploads/products/*
+!uploads/products/demo/
+uploads/categories/*/
+uploads/*.tmp
+
+# Divers
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.zip
+
+# Fichiers de test locaux
+c2
+i.html
